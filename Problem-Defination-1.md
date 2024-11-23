@@ -1,9 +1,7 @@
 | SI No | Questions | Answers | Objective | Function | Constraint |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | Should the machine be automatic or manual | Content Cell | Content Cell | Content Cell | Content Cell | Content Cell 
-
+| 1 | Should the machine be automatic or manual | The machine should be semi-autometic |   * |         
 | 2 | Machine should be fixed or portable | Machine should be portable | * |   |   |  
-| -- | -- | -- | -- | -- | -- | --
 | 3 | What should be the Maximum weight of the machine? | The machine should be 5kg |   |   | * |  
 | 4 | What should be the size of machine? | Mass dimensions 1.5 feet |   |   | * |  
 | 5 | Should the machine be user friendly | User friendly | * |   |   |  
