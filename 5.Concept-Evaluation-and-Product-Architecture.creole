@@ -34,12 +34,15 @@ PUGH CHART
 |   | Cost ||++| cheaper and reasonable than datum |
 
 5.2 SELECTED DESIGN
+![WhatsApp Image 2024-11-26 at 17 18 39_e458e564](https://github.com/user-attachments/assets/4332f918-570d-4249-8f58-f2210525851e)
 
-  
+
 
 5.3 PRODUCT ARCHITECTURE
 
 5.4 FUNCTION CLUSTERING
+![WhatsApp Image 2024-11-26 at 17 32 13_9de53124](https://github.com/user-attachments/assets/a4956077-b982-4013-822c-3645f95e2ad0)
+
   
 
 5.5 SUBSYSTEM LIST
