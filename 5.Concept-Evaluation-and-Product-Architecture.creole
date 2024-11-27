@@ -55,16 +55,16 @@ PUGH CHART
 5.6 INTERACTION BETWEEN SUBSYSTEMS
 5.6.1
 | Subsystem 1  |Subsystem 2| Subsystem 3 | 
-| Spatial | right | right |
-| Data | wrong | right |
-| Material | wrong | wrong |
+| Spatial || ✅ |
+| Data | ❌ | ✅ |
+| Material | ❌| ❌|
 
 | Subsystem 2 |Subsystem 1| Subsystem 3 | 
-| Spatial | right | right |
-| Data | wrong | right |
-| Material | wrong | wrong |
+| Spatial | ✅| ✅ |
+| Data | ❌ | ✅ |
+| Material | ❌ | ❌ |
 
 | Subsystem 3 |Subsystem 1| Subsystem 2 | 
-| Spatial | right | right |
-| Data | right | right |
-| Material | wrong | wrong |
+| Spatial | ✅ | ✅|
+| Data | ✅ | ✅|
+| Material | ❌ | ❌ |
