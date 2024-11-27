@@ -38,10 +38,11 @@ PUGH CHART
 
 
 
-5.3 PRODUCT ARCHITECTURE
+
 
 5.4 FUNCTION CLUSTERING
-![WhatsApp Image 2024-11-26 at 17 32 13_9de53124](https://github.com/user-attachments/assets/a4956077-b982-4013-822c-3645f95e2ad0)
+![WhatsApp Image 2024-11-27 at 08 42 48_7ae607d3](https://github.com/user-attachments/assets/42ce49fc-0fae-44bc-b990-fd21f8eae4ef)
+
 
   
 
