@@ -2,7 +2,7 @@ PUGH CHART
 | Design objectives  | Weights ||Design 1 ||Design 2 ||Design 3 ||Design 4 |
 | Safety | 9 |                  | - |   | datum |  | + |  | ++ | 
 | Ease of use | 7 ||- ||datum ||- ||++ |
-| Portability | 5 || -- ||datum ||++ ||++ |      
+| Stability | 5 || -- ||datum ||++ ||++ |      
 | Use of standard parts | 6 ||+ ||datum ||+||+ |
 | Cost | 6 ||--| |datum| |--| |++|
 | Score(+) |  ||6| | | |25| |60| 
@@ -14,22 +14,22 @@ PUGH CHART
 | Design No.  | Objective || Score Allocated | Justification for the Score |
 | 1.| Safety || - | not user friendly |
 |   | Ease to use || - | more complicated to operate|
-|   | Portability ||--| problematic in changing the direction|      
+|   | Stability ||--| Weight of the model is more than Datum|      
 |   | Use of Standard Parts ||+ |parts are easily avaliable|
 |   | Cost ||--|parts are much costiler than datum|
 | 2.| Safety || datum | |
 |   | Ease to use || datum | |
-|   | Portability ||datum| |
+|   | Stability ||datum| |
 |   | Use of Standard Parts ||datum | |
 |   | Cost ||datum||
 | 3.| Safety || + | User friendly  |
 |   | Ease to use || - | mechanical arm is much complicated to operate than datum | 
-|   | Portability ||++| user friendly |
+|   | Stability ||++| It is more Steady than the Datum |
 |   | Use of Standard Parts ||+| parts are easily avaliable |
 |   | Cost ||--| components are much more expensive |
 | 4.| Safety || ++ | Safer than datum because of,simple and light weight mechanism  |
 |   | Ease to use || ++ | much easier than datum for user to use | 
-|   | Portability ||++| user friendly and Aesthetic |
+|   | Stability ||++| It is more Steady than Datum |
 |   | Use of Standard Parts ||+| avaliability of components is easy |
 |   | Cost ||++| cheaper and reasonable than datum |
 
